@@ -57,7 +57,7 @@ def get_country_codes_from_metadata():
         if metadata_files:
             meta_path = os.path.join(cache_dir, metadata_files[0])
             country_codes = set()
-            with open(meta_path, 'r') as f:
+            with open(meta_path, 'r', encoding='utf-8-sig') as f:
                 for row in csv.DictReader(f):
                     if row.get('Region', '').strip():
                         country_codes.add(row['Country Code'])
@@ -168,7 +168,7 @@ def extract_zip():
         os.makedirs(cache_dir)
 
     try:
-        r = requests.get(url, stream=True)
+        r = requests.get(url, stream=True, headers={"User-Agent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)"})
         r.raise_for_status()
         z = zipfile.ZipFile(io.BytesIO(r.content))
         z.extractall(path=cache_dir)
