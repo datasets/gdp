@@ -7,7 +7,7 @@
     "Gross Domestic Product",
     "Time series"
   ],
-  "last_updated": "2026-04-08",
+  "last_updated": "2026-11-11",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -19,7 +19,7 @@
   "views": [
     {
       "name": "top-economies",
-      "title": "GDP of the World's 10 Largest Economies (2000\u20132023)",
+      "title": "GDP of the World's 10 Largest Economies (2000\u20132025)",
       "description": "GDP in current USD for the top 10 economies since 2000. The US has held a commanding lead throughout, while China's rapid ascent is the defining economic shift of the century. India overtook the UK and France in the early 2020s.",
       "resources": [
         "top-economies"
@@ -59,7 +59,7 @@
       "path": "data/top-economies.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "GDP in current USD trillions for the world's 10 largest economies, covering 2000\u20132023. Derived from the main gdp resource.",
+      "description": "GDP in current USD trillions for the world's 10 largest economies, covering 2000\u20132025. Derived from the main gdp resource.",
       "schema": {
         "fields": [
           {
