@@ -29,7 +29,7 @@
   "views": [
     {
       "name": "top-economies",
-      "title": "GDP of the world's 10 largest economies, trillions of current US dollars, 2000\u20132025",
+      "title": "GDP of the world's 10 largest economies, trillions of current US dollars, 2000–2025",
       "description": "China's economy grew from 12% of the size of the United States' in 2000 to a peak of 77% in 2021, then stood at 63% in 2025, measured in current US dollars. The United States has been the largest economy in every year since 1960.",
       "resources": [
         "top-economies"
@@ -69,7 +69,7 @@
       "path": "data/top-economies.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "GDP in current USD trillions for the world's 10 largest economies, covering 2000\u20132025. Derived from the main gdp resource.",
+      "description": "GDP in current USD trillions for the world's 10 largest economies, covering 2000–2025. Derived from the main gdp resource.",
       "schema": {
         "fields": [
           {
@@ -127,10 +127,16 @@
       "title": "World Bank, World Development Indicators: GDP (current US$), indicator NY.GDP.MKTP.CD (sources: World Bank national accounts data and OECD National Accounts data files)"
     }
   ],
-  "title": "GDP by Country, Region and World, Annual 1960\u20132025 (current US$)",
+  "title": "GDP by Country, Region and World, Annual 1960–2025 (current US$)",
   "version": "2026",
   "collection": "economic-data",
   "has_solutions": [
     "global-country-region-reference-data"
-  ]
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/actions.yml"
+  },
+  "status": "monitored"
 }
