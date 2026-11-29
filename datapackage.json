@@ -1,12 +1,22 @@
 {
-  "description": "Country, regional and world GDP in current US Dollars ($). Regional means collections of countries e.g. Europe & Central Asia. Data is sourced from the World Bank and turned into a standard normalized CSV.",
+  "description": "Annual gross domestic product (GDP) in current US dollars for countries and territories with available data, World Bank regional and income groups, and the world, 1960 to 2025, from the World Bank's World Development Indicators, plus the 10 largest economies since 2000.",
   "image": "http://assets.okfn.org/p/opendatahandbook/img/data-wrench.png",
   "keywords": [
     "GDP",
-    "World",
-    "Gross Domestic Product",
-    "Time series"
+    "gross domestic product",
+    "economy",
+    "economic growth",
+    "national accounts",
+    "countries",
+    "world",
+    "World Bank",
+    "World Development Indicators",
+    "annual",
+    "time series"
   ],
+  "temporalCoverage": "1960/2025",
+  "spatialCoverage": "World: countries and territories, World Bank regional and income groups, and the world total",
+  "citation": "World Bank, World Development Indicators, GDP (current US$), indicator NY.GDP.MKTP.CD. Packaged by DataHub, https://datahub.io/core/gdp.",
   "last_updated": "2026-11-11",
   "licenses": [
     {
@@ -19,8 +29,8 @@
   "views": [
     {
       "name": "top-economies",
-      "title": "GDP of the World's 10 Largest Economies (2000\u20132025)",
-      "description": "GDP in current USD for the top 10 economies since 2000. The US has held a commanding lead throughout, while China's rapid ascent is the defining economic shift of the century. India overtook the UK and France in the early 2020s.",
+      "title": "GDP of the world's 10 largest economies, trillions of current US dollars, 2000\u20132025",
+      "description": "China's economy grew from 12% of the size of the United States' in 2000 to a peak of 77% in 2021, then stood at 63% in 2025, measured in current US dollars. The United States has been the largest economy in every year since 1960.",
       "resources": [
         "top-economies"
       ],
@@ -65,17 +75,17 @@
           {
             "name": "country",
             "type": "string",
-            "description": "Country name"
+            "description": "Country name (text, no unit)"
           },
           {
             "name": "year",
             "type": "year",
-            "description": "Year of the GDP observation"
+            "description": "Calendar year of the observation (YYYY)"
           },
           {
             "name": "gdp_trillion",
             "type": "number",
-            "description": "GDP in current USD trillions"
+            "description": "GDP in trillions of current US dollars, rounded to 4 decimals"
           }
         ]
       }
@@ -89,20 +99,20 @@
           {
             "name": "Country Name",
             "type": "string",
-            "description": "Country or region name as given by the World Bank"
+            "description": "Country, region or income group name as given by the World Bank (text, no unit)"
           },
           {
             "name": "Country Code",
             "type": "string",
-            "description": "ISO 3166-1 alpha-3 country code or World Bank region code"
+            "description": "World Bank three-letter economy or group code, generally matching ISO 3166-1 alpha-3 for countries, with exceptions such as XKX (Kosovo) and CHI (Channel Islands); WLD = world; text, no unit"
           },
           {
             "name": "Year",
             "type": "year",
-            "description": "Year of the GDP observation"
+            "description": "Calendar year of the observation (YYYY)"
           },
           {
-            "description": "GDP in current USD",
+            "description": "GDP in current US dollars (not adjusted for inflation)",
             "name": "Value",
             "type": "number"
           }
@@ -112,12 +122,12 @@
   ],
   "sources": [
     {
-      "name": "World Bank and OECD",
-      "path": "http://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
-      "title": "World Bank and OECD"
+      "name": "World Bank",
+      "path": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD",
+      "title": "World Bank, World Development Indicators: GDP (current US$), indicator NY.GDP.MKTP.CD (sources: World Bank national accounts data and OECD National Accounts data files)"
     }
   ],
-  "title": "Country, Regional and World GDP (Gross Domestic Product)",
+  "title": "GDP by Country, Region and World, Annual 1960\u20132025 (current US$)",
   "version": "2026",
   "collection": "economic-data",
   "has_solutions": [

@@ -1,48 +1,48 @@
-<a className="gh-badge" href="https://datahub.io/core/gdp"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
+World GDP was $118.35 trillion in 2025, in current US dollars, according to the World Bank; the largest economy was the United States at $30.77 trillion (26% of the world total), followed by China at $19.50 trillion.
 
-Country, regional and world GDP in current US Dollars ($). Regional means
-collections of countries e.g. Europe & Central Asia.
+Annual gross domestic product (GDP) in current US dollars for countries and territories with available data, World Bank regional and income groups, and the world, from 1960, as published by the World Bank (indicator NY.GDP.MKTP.CD), plus a ready-made file of the 10 largest economies since 2000.
+
+## What stands out
+
+China's economy grew from 12% of the size of the United States' in 2000 to a peak of 77% in 2021, then stood at 63% in 2025, measured in current US dollars. The United States has been the largest economy in every year since 1960.
 
 ## Data
 
-The data is sourced from the World Bank (specifically [this dataset][current]) which
-in turn lists as sources: *World Bank national accounts data, and OECD National
-Accounts data files*.
+`data/gdp.csv` (resource `gdp-annual`): one row per country or group per year; years with no value are left out.
 
-Note that there are a variety of different GDP indicators on offer from the
-World Bank including:
+- `Country Name`: country, region or income group name as the World Bank gives it (text).
+- `Country Code`: World Bank three-letter economy or group code, generally matching ISO 3166-1 alpha-3 for countries, with exceptions such as `XKX` (Kosovo) and `CHI` (Channel Islands); `WLD` is the world and `EUU` the European Union.
+- `Year`: calendar year (YYYY).
+- `Value`: GDP in current US dollars (not adjusted for inflation).
 
-* [GDP in current USD][current]
-* [GDP in constant USD (2000)][constant]
-* [GDP, PPP (constant 2005 international $)][ppp]
-* [GDP (constant LCU)][lcu]
+`data/top-economies.csv` (resource `top-economies`, used by the chart): the 10 largest economies in the latest year, from 2000 onward.
 
-[constant]: http://data.worldbank.org/indicator/NY.GDP.MKTP.KD
-[current]: http://data.worldbank.org/indicator/NY.GDP.MKTP.CD
-[ppp]: http://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD
-[lcu]: http://data.worldbank.org/indicator/NY.GDP.MKTP.KN
+- `country`: country name (text).
+- `year`: calendar year (YYYY).
+- `gdp_trillion`: GDP in trillions of current US dollars, rounded to 4 decimals.
 
+## Caveats
 
-## Data notes
+- Current US dollars are not adjusted for inflation, and countries' values are converted at market exchange rates, so a currency's rise or fall moves its GDP even when output does not change. For growth or living standards use the World Bank's [constant-price][constant] or [PPP][ppp] series instead (also [constant LCU][lcu]).
+- `gdp.csv` mixes countries with regional and income groups, so do not add up its rows; use `WLD` for the world total.
+- The World Bank revises past years, so earlier values can change from one refresh to the next.
 
-- `data/gdp.csv` is regenerated automatically each month by `scripts/process.py`.
-- `data/top-economies.csv` is derived from `gdp.csv` by the same script: it covers the 10 largest economies (by latest-year GDP) from 2000 onward, with values in USD trillions.
+## Source and licence
 
-## Preparation
+World Bank, World Development Indicators, [GDP (current US$), NY.GDP.MKTP.CD][current], which in turn cites World Bank national accounts data and OECD National Accounts data files.
 
-Process is recorded and automated in python script:
+Licence: [Creative Commons Attribution 4.0][ccby] (CC BY 4.0), the licence under which the World Bank publishes the data. Attribution: World Bank, World Development Indicators.
 
-```
-scripts/process.py
-```
+## Cite as
 
-## Automation
+World Bank, World Development Indicators, GDP (current US$), indicator NY.GDP.MKTP.CD. Packaged by DataHub, https://datahub.io/core/gdp.
 
-Up-to-date (auto-updates every month) gdp dataset could be found on the datahub.io:
-https://datahub.io/core/gdp
+## Upkeep
 
-## License
+Updated monthly: a GitHub Actions job runs `scripts/process.py` on the first of each month, which downloads the latest World Bank file, rebuilds both CSVs, and rewrites the opening sentence, "What stands out" and the chart text from the data.
 
-This dataset is made available under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0).
-
-The underlying data originates from the [World Bank](http://data.worldbank.org/indicator/NY.GDP.MKTP.CD), which publishes its open data under CC BY 4.0. Attribution: World Bank – World Development Indicators.
+[constant]: https://data.worldbank.org/indicator/NY.GDP.MKTP.KD
+[current]: https://data.worldbank.org/indicator/NY.GDP.MKTP.CD
+[ppp]: https://data.worldbank.org/indicator/NY.GDP.MKTP.PP.KD
+[lcu]: https://data.worldbank.org/indicator/NY.GDP.MKTP.KN
+[ccby]: https://creativecommons.org/licenses/by/4.0/
