@@ -127,7 +127,7 @@
       "title": "World Bank, World Development Indicators: GDP (current US$), indicator NY.GDP.MKTP.CD (sources: World Bank national accounts data and OECD National Accounts data files)"
     }
   ],
-  "title": "GDP by Country, Region and World, Annual 1960\u20132025 (current US$)",
+  "title": "GDP by country, region and world (current US$)",
   "version": "2026",
   "collection": "economic-data",
   "has_solutions": [
@@ -135,7 +135,7 @@
   ],
   "upkeep": {
     "mode": "living",
-    "refresh": "quarterly",
+    "refresh": "monthly",
     "workflow": ".github/workflows/actions.yml"
   },
   "status": "monitored"

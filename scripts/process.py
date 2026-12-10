@@ -245,9 +245,9 @@ def update_datapackage(last_updated, top_start_year, top_end_year, s):
 
     dp['last_updated'] = str(last_updated)
     dp['version'] = str(current_year)
+    dp['upkeep']['refresh'] = 'monthly'
 
-    span = f"{s['coverage_start']}\u2013{s['coverage_end']}"
-    dp['title'] = f"GDP by Country, Region and World, Annual {span} (current US$)"
+    dp['title'] = "GDP by country, region and world (current US$)"
     dp['description'] = (
         f"Annual gross domestic product (GDP) in current US dollars for countries and territories with available data, "
         f"World Bank regional and income groups, and the world, {s['coverage_start']} to {s['coverage_end']}, "
