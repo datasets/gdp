@@ -69,7 +69,7 @@
       "path": "data/top-economies.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "GDP in current USD trillions for the world's 10 largest economies, covering 2000–2025. Derived from the main gdp resource.",
+      "description": "GDP in current USD trillions for the world's 10 largest economies, covering 2000\u20132025. Derived from the main gdp resource.",
       "schema": {
         "fields": [
           {
