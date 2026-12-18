@@ -264,7 +264,11 @@ def update_datapackage(last_updated, top_start_year, top_end_year, s):
             )
     for view in dp.get('views', []):
         if view.get('name') == 'top-economies':
-            view['title'] = f"GDP of the world's 10 largest economies, trillions of current US dollars, {year_range}"
+            view['title'] = (
+                f"{possessive(the(s['second']))[0].upper()}{possessive(the(s['second']))[1:]} economy has grown from "
+                f"{s['ratio_2000']:.0%} to {s['ratio_latest']:.0%} of the size of {possessive(the(s['first']))} "
+                f"since {s['ratio_start_year']}"
+            )
             view['description'] = stands_out(s)
 
     with open(datapackage_path, 'w') as f:
