@@ -1,4 +1,4 @@
-World GDP was $118.35 trillion in 2025, in current US dollars, according to the World Bank; the largest economy was the United States at $30.77 trillion (26% of the world total), followed by China at $19.50 trillion.
+World GDP was $118.62 trillion in 2025, in current US dollars, according to the World Bank; the largest economy was the United States at $30.77 trillion (26% of the world total), followed by China at $19.50 trillion.
 
 Annual gross domestic product (GDP) in current US dollars for countries and territories with available data, World Bank regional and income groups, and the world, from 1960, as published by the World Bank (indicator NY.GDP.MKTP.CD), plus a ready-made file of the 10 largest economies since 2000.
 

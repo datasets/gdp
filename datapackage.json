@@ -17,7 +17,7 @@
   "temporalCoverage": "1960/2025",
   "spatialCoverage": "World: countries and territories, World Bank regional and income groups, and the world total",
   "citation": "World Bank, World Development Indicators, GDP (current US$), indicator NY.GDP.MKTP.CD. Packaged by DataHub, https://datahub.io/core/gdp.",
-  "last_updated": "2026-11-11",
+  "last_updated": "2026-12-16",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -29,7 +29,7 @@
   "views": [
     {
       "name": "top-economies",
-      "title": "China's economy has grown from 12% to 63% of the size of America's since 2000",
+      "title": "GDP of the world's 10 largest economies, trillions of current US dollars, 2000\u20132025",
       "description": "China's economy grew from 12% of the size of the United States' in 2000 to a peak of 77% in 2021, then stood at 63% in 2025, measured in current US dollars. The United States has been the largest economy in every year since 1960.",
       "resources": [
         "top-economies"

@@ -62,21 +62,21 @@ Germany,2007,3.4841
 Germany,2008,3.8082
 Germany,2009,3.4785
 Germany,2010,3.4671
-Germany,2011,3.8236
-Germany,2012,3.5965
-Germany,2013,3.807
-Germany,2014,3.9649
-Germany,2015,3.4251
-Germany,2016,3.5368
-Germany,2017,3.7654
-Germany,2018,4.0554
-Germany,2019,3.9599
-Germany,2020,3.9414
-Germany,2021,4.3553
-Germany,2022,4.201
-Germany,2023,4.5622
-Germany,2024,4.6856
-Germany,2025,5.0509
+Germany,2011,3.824
+Germany,2012,3.5983
+Germany,2013,3.811
+Germany,2014,3.9702
+Germany,2015,3.433
+Germany,2016,3.5475
+Germany,2017,3.7798
+Germany,2018,4.075
+Germany,2019,3.9827
+Germany,2020,3.9722
+Germany,2021,4.3916
+Germany,2022,4.2234
+Germany,2023,4.6007
+Germany,2024,4.7483
+Germany,2025,5.1185
 Japan,2000,5.0424
 Japan,2001,4.4388
 Japan,2002,4.2459
@@ -103,32 +103,32 @@ Japan,2022,4.448
 Japan,2023,4.3849
 Japan,2024,4.19
 Japan,2025,4.4352
-United Kingdom,2000,1.6716
-United Kingdom,2001,1.6562
-United Kingdom,2002,1.7905
-United Kingdom,2003,2.0612
-United Kingdom,2004,2.4298
-United Kingdom,2005,2.5514
-United Kingdom,2006,2.7196
-United Kingdom,2007,3.1047
-United Kingdom,2008,2.9453
-United Kingdom,2009,2.4294
-United Kingdom,2010,2.4967
-United Kingdom,2011,2.6756
-United Kingdom,2012,2.7197
-United Kingdom,2013,2.7969
-United Kingdom,2014,3.0854
-United Kingdom,2015,2.9456
-United Kingdom,2016,2.7068
-United Kingdom,2017,2.6991
-United Kingdom,2018,2.897
-United Kingdom,2019,2.8757
-United Kingdom,2020,2.724
-United Kingdom,2021,3.1946
-United Kingdom,2022,3.1812
-United Kingdom,2023,3.4208
-United Kingdom,2024,3.6955
-United Kingdom,2025,4.0026
+United Kingdom,2000,1.665
+United Kingdom,2001,1.6494
+United Kingdom,2002,1.7831
+United Kingdom,2003,2.0529
+United Kingdom,2004,2.4202
+United Kingdom,2005,2.5411
+United Kingdom,2006,2.7089
+United Kingdom,2007,3.094
+United Kingdom,2008,2.9371
+United Kingdom,2009,2.4253
+United Kingdom,2010,2.4959
+United Kingdom,2011,2.6766
+United Kingdom,2012,2.7221
+United Kingdom,2013,2.8024
+United Kingdom,2014,3.0886
+United Kingdom,2015,2.947
+United Kingdom,2016,2.7079
+United Kingdom,2017,2.7058
+United Kingdom,2018,2.9058
+United Kingdom,2019,2.8891
+United Kingdom,2020,2.733
+United Kingdom,2021,3.2086
+United Kingdom,2022,3.1933
+United Kingdom,2023,3.4385
+United Kingdom,2024,3.7128
+United Kingdom,2025,4.0088
 India,2000,0.4684
 India,2001,0.4854
 India,2002,0.5149
@@ -151,10 +151,10 @@ India,2018,2.7029
 India,2019,2.8356
 India,2020,2.6749
 India,2021,3.1673
-India,2022,3.2499
-India,2023,3.5009
-India,2024,3.7608
-India,2025,3.9561
+India,2022,3.2573
+India,2023,3.5117
+India,2024,3.7598
+India,2025,3.909
 France,2000,1.361
 France,2001,1.3704
 France,2002,1.4924
@@ -178,9 +178,9 @@ France,2019,2.7228
 France,2020,2.6479
 France,2021,2.9664
 France,2022,2.7948
-France,2023,3.0563
-France,2024,3.1604
-France,2025,3.3663
+France,2023,3.0641
+France,2024,3.177
+France,2025,3.3798
 Russian Federation,2000,0.2597
 Russian Federation,2001,0.3066
 Russian Federation,2002,0.3455
@@ -217,22 +217,22 @@ Italy,2006,1.9586
 Italy,2007,2.2225
 Italy,2008,2.4175
 Italy,2009,2.2095
-Italy,2010,2.1449
-Italy,2011,2.307
-Italy,2012,2.0979
-Italy,2013,2.1532
-Italy,2014,2.1733
-Italy,2015,1.8454
-Italy,2016,1.8871
-Italy,2017,1.9707
-Italy,2018,2.0994
-Italy,2019,2.0196
-Italy,2020,1.9075
-Italy,2021,2.1792
-Italy,2022,2.1041
-Italy,2023,2.3169
-Italy,2024,2.3834
-Italy,2025,2.5516
+Italy,2010,2.1419
+Italy,2011,2.3042
+Italy,2012,2.0951
+Italy,2013,2.1502
+Italy,2014,2.1696
+Italy,2015,1.8424
+Italy,2016,1.8838
+Italy,2017,1.9671
+Italy,2018,2.0955
+Italy,2019,2.0154
+Italy,2020,1.9029
+Italy,2021,2.1747
+Italy,2022,2.1043
+Italy,2023,2.3158
+Italy,2024,2.3927
+Italy,2025,2.5594
 Canada,2000,0.7448
 Canada,2001,0.739
 Canada,2002,0.7607
@@ -258,4 +258,4 @@ Canada,2021,2.0224
 Canada,2022,2.2006
 Canada,2023,2.1966
 Canada,2024,2.2701
-Canada,2025,2.3199
+Canada,2025,2.3212
