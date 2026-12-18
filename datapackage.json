@@ -1,5 +1,5 @@
 {
-  "description": "Annual gross domestic product (GDP) in current US dollars for countries and territories with available data, World Bank regional and income groups, and the world, 1960 to 2025, from the World Bank's World Development Indicators, plus the 10 largest economies since 2000.",
+  "description": "World GDP was $119 trillion in 2025; the United States produced $31 trillion of it (26%) and China $19 trillion, up from 12% of the US economy in 2000 to 63%. Annual GDP in current US dollars for every country and territory, World Bank regions and income groups, and the world, 1960 to 2025, plus the 10 largest economies since 2000.",
   "image": "http://assets.okfn.org/p/opendatahandbook/img/data-wrench.png",
   "keywords": [
     "GDP",
@@ -69,7 +69,7 @@
       "path": "data/top-economies.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "description": "GDP in current USD trillions for the world's 10 largest economies, covering 2000\u20132025. Derived from the main gdp resource.",
+      "description": "GDP in current USD trillions for the world's 10 largest economies, covering 2000–2025. Derived from the main gdp resource.",
       "schema": {
         "fields": [
           {
