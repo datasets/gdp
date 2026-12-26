@@ -76,12 +76,12 @@
                 "axis": {
                   "title": null,
                   "format": "d",
-                  "tickCount": 8
+                  "values": [2000, 2005, 2010, 2015, 2020, 2025]
                 },
                 "scale": {
                   "domain": [
                     2000,
-                    2029
+                    2038
                   ],
                   "nice": false
                 }
@@ -137,12 +137,12 @@
                 "axis": {
                   "title": null,
                   "format": "d",
-                  "tickCount": 8
+                  "values": [2000, 2005, 2010, 2015, 2020, 2025]
                 },
                 "scale": {
                   "domain": [
                     2000,
-                    2029
+                    2038
                   ],
                   "nice": false
                 }
@@ -201,12 +201,12 @@
                 "axis": {
                   "title": null,
                   "format": "d",
-                  "tickCount": 8
+                  "values": [2000, 2005, 2010, 2015, 2020, 2025]
                 },
                 "scale": {
                   "domain": [
                     2000,
-                    2029
+                    2038
                   ],
                   "nice": false
                 }
@@ -263,12 +263,12 @@
                 "axis": {
                   "title": null,
                   "format": "d",
-                  "tickCount": 8
+                  "values": [2000, 2005, 2010, 2015, 2020, 2025]
                 },
                 "scale": {
                   "domain": [
                     2000,
-                    2029
+                    2038
                   ],
                   "nice": false
                 }
