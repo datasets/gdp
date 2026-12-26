@@ -34,30 +34,258 @@
       "resources": [
         "top-economies"
       ],
-      "specType": "plot",
+      "specType": "vega-lite",
       "spec": {
-        "height": 460,
-        "marginLeft": 65,
-        "marginRight": 20,
-        "x": {
-          "label": "Year",
-          "tickFormat": ".0f"
-        },
-        "y": {
-          "label": "GDP (USD Trillion)",
-          "grid": true
-        },
-        "color": {
-          "legend": true
-        },
-        "marks": [
+        "width": "container",
+        "height": 420,
+        "transform": [
           {
-            "type": "line",
-            "x": "year",
-            "y": "gdp_trillion",
-            "stroke": "country",
-            "strokeWidth": 2,
-            "tip": true
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "y"
+          },
+          {
+            "calculate": "toNumber(datum.gdp_trillion)",
+            "as": "v"
+          },
+          {
+            "joinaggregate": [
+              {
+                "op": "max",
+                "field": "y",
+                "as": "last"
+              }
+            ]
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "!(indexof(['United States','China'], datum.country) >= 0)"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "color": "#b4bac4",
+              "strokeWidth": 1.3
+            },
+            "encoding": {
+              "x": {
+                "field": "y",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "tickCount": 8
+                },
+                "scale": {
+                  "domain": [
+                    2000,
+                    2029
+                  ],
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "GDP, trillions of US dollars",
+                "scale": {
+                  "zero": true
+                }
+              },
+              "detail": {
+                "field": "country",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "y",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "GDP, $ trillion",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "indexof(['United States','China'], datum.country) >= 0"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "color": "#111827",
+              "strokeWidth": 2.4
+            },
+            "encoding": {
+              "x": {
+                "field": "y",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "tickCount": 8
+                },
+                "scale": {
+                  "domain": [
+                    2000,
+                    2029
+                  ],
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "GDP, trillions of US dollars",
+                "scale": {
+                  "zero": true
+                }
+              },
+              "detail": {
+                "field": "country",
+                "type": "nominal"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "y",
+                  "type": "quantitative",
+                  "title": "Year",
+                  "format": "d"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "GDP, $ trillion",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "indexof(['United States','China'], datum.country) >= 0 && datum.y === datum.last"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 12,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "y",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "tickCount": 8
+                },
+                "scale": {
+                  "domain": [
+                    2000,
+                    2029
+                  ],
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "GDP, trillions of US dollars",
+                "scale": {
+                  "zero": true
+                }
+              },
+              "text": {
+                "field": "country",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "!(indexof(['United States','China'], datum.country) >= 0) && datum.y === datum.last"
+              },
+              {
+                "aggregate": [
+                  {
+                    "op": "mean",
+                    "field": "v",
+                    "as": "v"
+                  },
+                  {
+                    "op": "max",
+                    "field": "y",
+                    "as": "y"
+                  }
+                ]
+              },
+              {
+                "calculate": "'The next eight'",
+                "as": "label"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 6,
+              "fontSize": 12,
+              "color": "#6b7280"
+            },
+            "encoding": {
+              "x": {
+                "field": "y",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d",
+                  "tickCount": 8
+                },
+                "scale": {
+                  "domain": [
+                    2000,
+                    2029
+                  ],
+                  "nice": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "title": "GDP, trillions of US dollars",
+                "scale": {
+                  "zero": true
+                }
+              },
+              "text": {
+                "field": "label",
+                "type": "nominal"
+              }
+            }
           }
         ]
       }
