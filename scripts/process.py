@@ -204,12 +204,22 @@ def summarise(gdp_csv):
     }
 
 
+def lead_sentence(s):
+    """The finding that opens the README and the description."""
+    second = possessive(the(s['second']))
+    second = second[0].upper() + second[1:]
+    if s['ratio_peak_year'] == s['latest']:
+        return (f"{second} economy reached {s['ratio_latest']:.0%} of the size of {possessive(the(s['first']))} "
+                f"in {s['latest']}, up from {s['ratio_2000']:.0%} in {s['ratio_start_year']}.")
+    return (f"{second} economy reached {s['ratio_peak']:.0%} of the size of {possessive(the(s['first']))} "
+            f"in {s['ratio_peak_year']}; by {s['latest']} it was down to {s['ratio_latest']:.0%}.")
+
+
 def opening_sentence(s):
     return (
-        f"World GDP was {trillions(s['world'])} in {s['latest']}, in current US dollars, "
-        f"according to the World Bank; the largest economy was {the(s['first'])} at "
-        f"{trillions(s['first_value'])} ({s['first_share']:.0%} of the world total), "
-        f"followed by {the(s['second'])} at {trillions(s['second_value'])}."
+        f"{lead_sentence(s)} World GDP was ${s['world'] / 1e12:.0f} trillion in {s['latest']}, "
+        f"with {the(s['first'])} at ${s['first_value'] / 1e12:.0f} trillion "
+        f"and {the(s['second'])} at ${s['second_value'] / 1e12:.0f} trillion."
     )
 
 
@@ -249,6 +259,7 @@ def update_datapackage(last_updated, top_start_year, top_end_year, s):
 
     dp['title'] = "GDP by country, region and world (current US$)"
     dp['description'] = (
+        f"{lead_sentence(s)} "
         f"Annual gross domestic product (GDP) in current US dollars for countries and territories with available data, "
         f"World Bank regional and income groups, and the world, {s['coverage_start']} to {s['coverage_end']}, "
         f"from the World Bank's World Development Indicators, plus the 10 largest economies since 2000."
