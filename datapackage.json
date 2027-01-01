@@ -384,7 +384,7 @@
     }
   ],
   "title": "GDP by country, region and world (current US$)",
-  "version": "2026",
+  "version": "2027",
   "collection": "economic-data",
   "has_solutions": [
     "global-country-region-reference-data"
