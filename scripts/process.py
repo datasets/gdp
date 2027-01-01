@@ -205,7 +205,7 @@ def summarise(gdp_csv):
 
 
 def lead_sentence(s):
-    """The finding that opens the README and the description."""
+    """The finding that follows the headline figures in the README and the description."""
     second = possessive(the(s['second']))
     second = second[0].upper() + second[1:]
     if s['ratio_peak_year'] == s['latest']:
@@ -217,9 +217,9 @@ def lead_sentence(s):
 
 def opening_sentence(s):
     return (
-        f"{lead_sentence(s)} World GDP was ${s['world'] / 1e12:.0f} trillion in {s['latest']}, "
+        f"World GDP was ${s['world'] / 1e12:.0f} trillion in {s['latest']}, "
         f"with {the(s['first'])} at ${s['first_value'] / 1e12:.0f} trillion "
-        f"and {the(s['second'])} at ${s['second_value'] / 1e12:.0f} trillion."
+        f"and {the(s['second'])} at ${s['second_value'] / 1e12:.0f} trillion. {lead_sentence(s)}"
     )
 
 
@@ -257,12 +257,11 @@ def update_datapackage(last_updated, top_start_year, top_end_year, s):
     dp['version'] = str(current_year)
     dp['upkeep']['refresh'] = 'monthly'
 
-    dp['title'] = "GDP by country, region and world (current US$)"
+    dp['title'] = f"GDP by country dataset (CSV), {s['coverage_start']} to {s['coverage_end']}"
     dp['description'] = (
-        f"{lead_sentence(s)} "
-        f"Annual gross domestic product (GDP) in current US dollars for countries and territories with available data, "
-        f"World Bank regional and income groups, and the world, {s['coverage_start']} to {s['coverage_end']}, "
-        f"from the World Bank's World Development Indicators, plus the 10 largest economies since 2000."
+        f"GDP by country for every year from {s['coverage_start']} to {s['coverage_end']}, as a CSV dataset in current US dollars, "
+        f"from the World Bank. {opening_sentence(s)} "
+        f"Includes regions, income groups and the 10 largest economies since 2000."
     )
     dp['temporalCoverage'] = f"{s['coverage_start']}/{s['coverage_end']}"
 

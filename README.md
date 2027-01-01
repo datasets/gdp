@@ -1,4 +1,4 @@
-China's economy reached 77% of the size of the United States' in 2021; by 2025 it was down to 63%. World GDP was $119 trillion in 2025, with the United States at $31 trillion and China at $19 trillion.
+World GDP was $119 trillion in 2025, with the United States at $31 trillion and China at $19 trillion. China's economy reached 77% of the size of the United States' in 2021; by 2025 it was down to 63%.
 
 Annual gross domestic product (GDP) in current US dollars for countries and territories with available data, World Bank regional and income groups, and the world, from 1960, as published by the World Bank (indicator NY.GDP.MKTP.CD), plus a ready-made file of the 10 largest economies since 2000.
 

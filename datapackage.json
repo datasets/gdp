@@ -1,5 +1,5 @@
 {
-  "description": "China's economy reached 77% of the size of the United States' in 2021; by 2025 it was down to 63%. Annual gross domestic product (GDP) in current US dollars for countries and territories with available data, World Bank regional and income groups, and the world, 1960 to 2025, from the World Bank's World Development Indicators, plus the 10 largest economies since 2000.",
+  "description": "GDP by country for every year from 1960 to 2025, as a CSV dataset in current US dollars, from the World Bank. World GDP was $119 trillion in 2025, with the United States at $31 trillion and China at $19 trillion. China's economy reached 77% of the size of the United States' in 2021; by 2025 it was down to 63%. Includes regions, income groups and the 10 largest economies since 2000.",
   "image": "http://assets.okfn.org/p/opendatahandbook/img/data-wrench.png",
   "keywords": [
     "GDP",
@@ -383,7 +383,7 @@
       "title": "World Bank, World Development Indicators: GDP (current US$), indicator NY.GDP.MKTP.CD (sources: World Bank national accounts data and OECD National Accounts data files)"
     }
   ],
-  "title": "GDP by country, region and world (current US$)",
+  "title": "GDP by country dataset (CSV), 1960 to 2025",
   "version": "2027",
   "collection": "economic-data",
   "has_solutions": [
