@@ -6,6 +6,10 @@ Annual gross domestic product (GDP) in current US dollars for countries and terr
 
 China's economy grew from 12% of the size of the United States' in 2000 to a peak of 77% in 2021, then stood at 63% in 2025, measured in current US dollars. The United States has been the largest economy in every year since 1960.
 
+## Stories from this data
+
+- [Extreme poverty was ending. Why has it stalled?](https://datahub.io/blog/poverty-stall): For a generation the share of people living on less than $3 a day fell by about a point a year. In the seven years since 2019 it has fallen by one point in all. The biggest reason is that East Asia has few very poor people left.
+
 ## Data
 
 `data/gdp.csv` (resource `gdp-annual`): one row per country or group per year; years with no value are left out.
